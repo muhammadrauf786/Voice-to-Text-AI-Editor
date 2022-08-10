@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice-to-Text AI Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Voice-to-Text <span>AI Editor</span></h1>
+            <p>Record your voice. Get perfect formatting instantly.</p>
+        </header>
+
+        <div class="recorder-section">
+            <div class="timer" id="timer">00:00</div>
+            <p class="status-msg" id="statusMsg">Ready to record.</p>
+            <div class="controls">
+                <button id="startBtn" class="btn btn-primary">Start Recording</button>
+                <button id="stopBtn" class="btn btn-danger" disabled>Stop & Transcribe</button>
+            </div>
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+        </div>
+
+        <div class="editor-section">
+            <div class="editor-header">
+                <h2>Transcript Editor</h2>
+                <button id="copyBtn" class="btn btn-outline">Copy Text</button>
+            </div>
+            <div id="editor" contenteditable="true" class="rich-text-editor" placeholder="Your formatted text will appear here..."></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
